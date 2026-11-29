@@ -1,9 +1,40 @@
 {
-  "generatedAt": "2026-11-28T07:00:20.642Z",
+  "generatedAt": "2026-11-29T07:00:20.203Z",
   "lookbackHours": 24,
-  "x": [],
+  "x": [
+    {
+      "source": "x",
+      "name": "Jay Gupta",
+      "handle": "jayagup10",
+      "bio": "tweets about AI and other fun stuff. currently @foundationcap; wrote the context graph paper.\n\npreviously McKinsey, @georgiatech, @stackfolio (acquired),",
+      "tweets": [
+        {
+          "id": "2126871513332928579",
+          "text": "Google just stumbled into an unexpected distribution wedge in AI: power users running Gemini Neon to audit the Claude systems they already pay for.\n\nOver the last few days, viral audits dothree things: \n\n1.)  Weaponized loss aversion: people move faster to stop bleeding on Anthropic \"I wanna know how much I am losing\"\n\n2.)  Made Claude's limitations concrete: waste, constraints, writing, judgment, collapsing a perceived frontier lead only weeks after Opus 5.5 launched as \"undefeatable\" \n\n3.) Turned Google into a real contender in the power-user conversation while enterprise spend is still early dayz\n\nThe timing couldn't be worse for Anthropic. Monday after Thanksgiving is right when enterprises are locking in 2027 AI budgets, expect a flurry of CFOs and CIOs logging in to run this audit across their orgs and see everything going wrong in their Claude stacks. Cost already blew up the budget conversation this year after Uber burned through its entire annual AI budget in four months.... pairing runaway spend with concrete audit receipts is going to be brutal. \n\nIf Google wants to quickly take market share, it should lean hard into \"audit your Claude work\" and every other model provider should take notes for their next launch!",
+          "createdAt": "2026-11-29T02:50:58.000Z",
+          "url": "https://x.com/jayagup10/status/2126871513332928579",
+          "likes": 148,
+          "retweets": 16,
+          "replies": 20,
+          "isQuote": false,
+          "quotedTweetId": null
+        },
+        {
+          "id": "2126576000880582842",
+          "text": "☠️ https://t.co/2oyPcJAtfa",
+          "createdAt": "2026-11-28T07:16:43.000Z",
+          "url": "https://x.com/jayagup10/status/2126576000880582842",
+          "likes": 68,
+          "retweets": 0,
+          "replies": 0,
+          "isQuote": true,
+          "quotedTweetId": "2126565291165635039"
+        }
+      ]
+    }
+  ],
   "stats": {
-    "xBuilders": 0,
-    "totalTweets": 0
+    "xBuilders": 1,
+    "totalTweets": 2
   }
 }
