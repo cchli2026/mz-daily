@@ -1,40 +1,29 @@
 {
-  "generatedAt": "2026-12-01T07:01:00.545Z",
+  "generatedAt": "2026-12-02T07:00:19.993Z",
   "lookbackHours": 24,
   "x": [
     {
       "source": "x",
-      "name": "Jay Gupta",
-      "handle": "jayagup10",
-      "bio": "tweets about AI and other fun stuff. currently @foundationcap; wrote the context graph paper.\n\npreviously McKinsey, @georgiatech, @stackfolio (acquired),",
+      "name": "Satya Nadella",
+      "handle": "satyanadella",
+      "bio": "Chairman and CEO at Microsoft",
       "tweets": [
         {
-          "id": "2127605071596970390",
-          "text": "So proud of @mgarimella and my brother @agupta_108. Forbes listed Actively first on the 2027 30 Under 30 AI list 🚀\n\nMihir won the Google Science Fair at 14 building robots inspired by fruit flies, ran TreeHacks, and wrote his Stanford honors thesis on interactive ML with Chris Ré on his committee. He’s also one of the best talent spotters I know. Two of Actively’s first interns, @ypatil125 and @rhythmrg , went on to found Applied Compute, which Palo Alto Networks just agreed to buy for $4.5B. (lfg)\n\nAnshul sees where the market is going long before it gets there, and then he builds it. In early 2025, before most of the market caught on, Actively was building around context, persistent long-horizon agents, and proactive intelligence. They’ve raised $70M and now enterprise GTM teams run revenue on Actively.\n\nBet on these two :)",
-          "createdAt": "2026-12-01T03:25:52.000Z",
-          "url": "https://x.com/jayagup10/status/2127605071596970390",
-          "likes": 60,
-          "retweets": 2,
-          "replies": 6,
-          "isQuote": true,
-          "quotedTweetId": "2127462878760641014"
-        },
-        {
-          "id": "2127445629471494571",
-          "text": "Interesting that none of these massive media outlets have picked this up - Google’s up a decent amount but even then, you’ve really gotta be digging https://t.co/MgEvvd0SP2",
-          "createdAt": "2026-11-30T16:52:18.000Z",
-          "url": "https://x.com/jayagup10/status/2127445629471494571",
-          "likes": 61,
-          "retweets": 2,
-          "replies": 2,
-          "isQuote": true,
-          "quotedTweetId": "2127441848339988867"
+          "id": "2127906938143011054",
+          "text": "Grateful for all Warren taught us! Keep learning, think for the long term, and use what you have to make a difference for others.\n\nMy thoughts are with his family and friends, and the entire community. https://t.co/iPfYNYm9KP",
+          "createdAt": "2026-12-01T23:25:23.000Z",
+          "url": "https://x.com/satyanadella/status/2127906938143011054",
+          "likes": 12445,
+          "retweets": 637,
+          "replies": 135,
+          "isQuote": false,
+          "quotedTweetId": null
         }
       ]
     }
   ],
   "stats": {
     "xBuilders": 1,
-    "totalTweets": 2
+    "totalTweets": 1
   }
 }
