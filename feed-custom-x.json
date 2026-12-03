@@ -1,21 +1,32 @@
 {
-  "generatedAt": "2026-12-02T07:00:19.993Z",
+  "generatedAt": "2026-12-03T07:00:18.369Z",
   "lookbackHours": 24,
   "x": [
     {
       "source": "x",
-      "name": "Satya Nadella",
-      "handle": "satyanadella",
-      "bio": "Chairman and CEO at Microsoft",
+      "name": "Jay Gupta",
+      "handle": "jayagup10",
+      "bio": "tweets about AI and other fun stuff. currently @foundationcap; wrote the context graph paper.\n\npreviously McKinsey, @georgiatech, @stackfolio (acquired),",
       "tweets": [
         {
-          "id": "2127906938143011054",
-          "text": "Grateful for all Warren taught us! Keep learning, think for the long term, and use what you have to make a difference for others.\n\nMy thoughts are with his family and friends, and the entire community. https://t.co/iPfYNYm9KP",
-          "createdAt": "2026-12-01T23:25:23.000Z",
-          "url": "https://x.com/satyanadella/status/2127906938143011054",
-          "likes": 12445,
-          "retweets": 637,
-          "replies": 135,
+          "id": "2128154352816955564",
+          "text": "Amazon got one\nAMD got one\nNVDA got a few \nMSFT got one \nGoogle is cooking rn",
+          "createdAt": "2026-12-02T15:48:31.000Z",
+          "url": "https://x.com/jayagup10/status/2128154352816955564",
+          "likes": 7,
+          "retweets": 0,
+          "replies": 3,
+          "isQuote": false,
+          "quotedTweetId": null
+        },
+        {
+          "id": "2128133185167114516",
+          "text": "Every investor I chat with has the same neolab thesis, said with total confidence and conviction: \"Elon or Jensen will buy it.\"\n\nEven at $2B a pop, 50 neolabs is $100B of acquisitions! \n\nThey can't be the exit for all of them. Who's the buyer for neolab #12? Or is everyone just banking on Elon / Jensen",
+          "createdAt": "2026-12-02T14:24:24.000Z",
+          "url": "https://x.com/jayagup10/status/2128133185167114516",
+          "likes": 103,
+          "retweets": 2,
+          "replies": 18,
           "isQuote": false,
           "quotedTweetId": null
         }
@@ -24,6 +35,6 @@
   ],
   "stats": {
     "xBuilders": 1,
-    "totalTweets": 1
+    "totalTweets": 2
   }
 }
