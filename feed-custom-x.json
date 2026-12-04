@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T07:00:18.369Z",
+  "generatedAt": "2026-12-04T07:00:19.502Z",
   "lookbackHours": 24,
   "x": [
     {
@@ -9,24 +9,35 @@
       "bio": "tweets about AI and other fun stuff. currently @foundationcap; wrote the context graph paper.\n\npreviously McKinsey, @georgiatech, @stackfolio (acquired),",
       "tweets": [
         {
-          "id": "2128154352816955564",
-          "text": "Amazon got one\nAMD got one\nNVDA got a few \nMSFT got one \nGoogle is cooking rn",
-          "createdAt": "2026-12-02T15:48:31.000Z",
-          "url": "https://x.com/jayagup10/status/2128154352816955564",
-          "likes": 7,
-          "retweets": 0,
+          "id": "2128533612496884131",
+          "text": "Grateful to be on this list, and even more grateful to build alongside the founders and people who made it possible :)",
+          "createdAt": "2026-12-03T16:55:34.000Z",
+          "url": "https://x.com/jayagup10/status/2128533612496884131",
+          "likes": 19,
+          "retweets": 1,
           "replies": 3,
           "isQuote": false,
           "quotedTweetId": null
         },
         {
-          "id": "2128133185167114516",
-          "text": "Every investor I chat with has the same neolab thesis, said with total confidence and conviction: \"Elon or Jensen will buy it.\"\n\nEven at $2B a pop, 50 neolabs is $100B of acquisitions! \n\nThey can't be the exit for all of them. Who's the buyer for neolab #12? Or is everyone just banking on Elon / Jensen",
-          "createdAt": "2026-12-02T14:24:24.000Z",
-          "url": "https://x.com/jayagup10/status/2128133185167114516",
-          "likes": 103,
-          "retweets": 2,
-          "replies": 18,
+          "id": "2128533610965942712",
+          "text": "and to the two closest friends I have who also happen to be in venture:\n\n@ayeshaaroraa - Ayesha possesses a rare alloy of qualities: she is generous toward people and unsparing about decisions, when most of us are granted only one. She has an uncanny eye for founders, and her hustle is ferocious. She taught me equanimity, which I sorely lacked, and resilience, which I needed even more. Venture surely has some shitty days - and she is always a steady force of nature & always reflecting me back with perfect honesty! \n@theanantpai Our friendship was born at McKinsey, and the conversation we started there has never ended. He reasons from first principles with serene rigor and can teach himself almost anything. Yet his heart is the more formidable instrument: he taught me how to extend grace to people who have not yet earned it, how to hold perspectives that are not my own, and how to take real pushback, the rarest kindness a friend can offer!!\n\nand there are so many more people to shout out so ill try my best but know that i wont be comprehensive here @laurijmoore @apoorvapandhi for mentoring me here when i started off in vc",
+          "createdAt": "2026-12-03T16:55:33.000Z",
+          "url": "https://x.com/jayagup10/status/2128533610965942712",
+          "likes": 25,
+          "retweets": 1,
+          "replies": 2,
+          "isQuote": false,
+          "quotedTweetId": null
+        },
+        {
+          "id": "2128533609271439461",
+          "text": "@agupta_108 - To my brother who also made the list here, thank you. Thanks for all the advice and for when you and @mgarimella will kindly inform me who is a grifter and explain me in full technical depth about everything related to RL and post-training, and your fave, context \n\nto my parent - no words could really ever be enough, so thank you, and hopefully my carry can return those hefty kumon bills one day",
+          "createdAt": "2026-12-03T16:55:33.000Z",
+          "url": "https://x.com/jayagup10/status/2128533609271439461",
+          "likes": 20,
+          "retweets": 1,
+          "replies": 1,
           "isQuote": false,
           "quotedTweetId": null
         }
@@ -35,6 +46,6 @@
   ],
   "stats": {
     "xBuilders": 1,
-    "totalTweets": 2
+    "totalTweets": 3
   }
 }
