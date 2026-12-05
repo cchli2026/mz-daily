@@ -1,51 +1,29 @@
 {
-  "generatedAt": "2026-12-04T07:00:19.502Z",
+  "generatedAt": "2026-12-05T07:00:15.026Z",
   "lookbackHours": 24,
   "x": [
     {
       "source": "x",
-      "name": "Jay Gupta",
-      "handle": "jayagup10",
-      "bio": "tweets about AI and other fun stuff. currently @foundationcap; wrote the context graph paper.\n\npreviously McKinsey, @georgiatech, @stackfolio (acquired),",
+      "name": "Satya Nadella",
+      "handle": "satyanadella",
+      "bio": "Chairman and CEO at Microsoft",
       "tweets": [
         {
-          "id": "2128533612496884131",
-          "text": "Grateful to be on this list, and even more grateful to build alongside the founders and people who made it possible :)",
-          "createdAt": "2026-12-03T16:55:34.000Z",
-          "url": "https://x.com/jayagup10/status/2128533612496884131",
-          "likes": 19,
-          "retweets": 1,
-          "replies": 3,
-          "isQuote": false,
-          "quotedTweetId": null
-        },
-        {
-          "id": "2128533610965942712",
-          "text": "and to the two closest friends I have who also happen to be in venture:\n\n@ayeshaaroraa - Ayesha possesses a rare alloy of qualities: she is generous toward people and unsparing about decisions, when most of us are granted only one. She has an uncanny eye for founders, and her hustle is ferocious. She taught me equanimity, which I sorely lacked, and resilience, which I needed even more. Venture surely has some shitty days - and she is always a steady force of nature & always reflecting me back with perfect honesty! \n@theanantpai Our friendship was born at McKinsey, and the conversation we started there has never ended. He reasons from first principles with serene rigor and can teach himself almost anything. Yet his heart is the more formidable instrument: he taught me how to extend grace to people who have not yet earned it, how to hold perspectives that are not my own, and how to take real pushback, the rarest kindness a friend can offer!!\n\nand there are so many more people to shout out so ill try my best but know that i wont be comprehensive here @laurijmoore @apoorvapandhi for mentoring me here when i started off in vc",
-          "createdAt": "2026-12-03T16:55:33.000Z",
-          "url": "https://x.com/jayagup10/status/2128533610965942712",
-          "likes": 25,
-          "retweets": 1,
-          "replies": 2,
-          "isQuote": false,
-          "quotedTweetId": null
-        },
-        {
-          "id": "2128533609271439461",
-          "text": "@agupta_108 - To my brother who also made the list here, thank you. Thanks for all the advice and for when you and @mgarimella will kindly inform me who is a grifter and explain me in full technical depth about everything related to RL and post-training, and your fave, context \n\nto my parent - no words could really ever be enough, so thank you, and hopefully my carry can return those hefty kumon bills one day",
-          "createdAt": "2026-12-03T16:55:33.000Z",
-          "url": "https://x.com/jayagup10/status/2128533609271439461",
-          "likes": 20,
-          "retweets": 1,
-          "replies": 1,
-          "isQuote": false,
-          "quotedTweetId": null
+          "id": "2128913324612219128",
+          "text": "Copilot Fusion is now #1 on the @ArtificialAnlys Agent Index, delivering the highest quality of any coding agent tested, at up to 67% lower cost per task. https://t.co/DbrWmFzqox",
+          "createdAt": "2026-12-04T18:04:24.000Z",
+          "url": "https://x.com/satyanadella/status/2128913324612219128",
+          "likes": 1488,
+          "retweets": 118,
+          "replies": 174,
+          "isQuote": true,
+          "quotedTweetId": "2128897423720202341"
         }
       ]
     }
   ],
   "stats": {
     "xBuilders": 1,
-    "totalTweets": 3
+    "totalTweets": 1
   }
 }
