@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T07:00:17.806Z",
+  "generatedAt": "2026-12-08T07:00:18.597Z",
   "lookbackHours": 24,
   "x": [
     {
@@ -9,15 +9,15 @@
       "bio": "Chairman and CEO at Microsoft",
       "tweets": [
         {
-          "id": "2129601701812592963",
-          "text": "https://t.co/D6jiYnvajA",
-          "createdAt": "2026-12-06T15:39:46.000Z",
-          "url": "https://x.com/satyanadella/status/2129601701812592963",
-          "likes": 8871,
-          "retweets": 1435,
-          "replies": 573,
-          "isQuote": false,
-          "quotedTweetId": null
+          "id": "2130105136706167114",
+          "text": "Same models, different harnesses, and the harness makes the difference. Great to see Copilot CLI tied for first on the @huggingface leaderboard. https://t.co/FqAUaLPDJc",
+          "createdAt": "2026-12-08T01:00:14.000Z",
+          "url": "https://x.com/satyanadella/status/2130105136706167114",
+          "likes": 862,
+          "retweets": 77,
+          "replies": 96,
+          "isQuote": true,
+          "quotedTweetId": "2128885485246521438"
         }
       ]
     }
