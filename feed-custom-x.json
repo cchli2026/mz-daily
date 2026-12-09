@@ -1,7 +1,26 @@
 {
-  "generatedAt": "2026-12-08T07:00:18.597Z",
+  "generatedAt": "2026-12-09T07:00:14.710Z",
   "lookbackHours": 24,
   "x": [
+    {
+      "source": "x",
+      "name": "Jay Gupta",
+      "handle": "jayagup10",
+      "bio": "tweets about AI and other fun stuff. currently @foundationcap; wrote the context graph paper.\n\npreviously McKinsey, @georgiatech, @stackfolio (acquired),",
+      "tweets": [
+        {
+          "id": "2130449226664755468",
+          "text": "What this tells me about AI x sales:\n\n1.) Sales might be the best enterprise opportunity for open weight models\n\n2.) Sales is a context & EQ problem, not an intelligence problem - it's also not \"context\" in the CRM / emails, call transcripts, etc. \n\n3.) Model upgrades can become a big risk to manage for high context, low intelligence work\n\nGood work! @agupta_108 @mgarimella",
+          "createdAt": "2026-12-08T23:47:32.000Z",
+          "url": "https://x.com/jayagup10/status/2130449226664755468",
+          "likes": 70,
+          "retweets": 5,
+          "replies": 2,
+          "isQuote": true,
+          "quotedTweetId": "2130370780836090110"
+        }
+      ]
+    },
     {
       "source": "x",
       "name": "Satya Nadella",
@@ -9,21 +28,32 @@
       "bio": "Chairman and CEO at Microsoft",
       "tweets": [
         {
-          "id": "2130105136706167114",
-          "text": "Same models, different harnesses, and the harness makes the difference. Great to see Copilot CLI tied for first on the @huggingface leaderboard. https://t.co/FqAUaLPDJc",
-          "createdAt": "2026-12-08T01:00:14.000Z",
-          "url": "https://x.com/satyanadella/status/2130105136706167114",
-          "likes": 862,
-          "retweets": 77,
-          "replies": 96,
+          "id": "2130367291191968139",
+          "text": "Given scaling laws we continue to see the frontier models advance, and new capabilities “emerge” (e.g. cryptography & cyber).\n\nWe are effectively at a point where we have two frontiers. Sovereign frontier with dual use capabilities. And a Commercial frontier with broad diffusion throughout the economy.\n\nIt’s great to see the USG/SI Force engaged with the sovereign frontier and providing guidance to model developers on safety. And as Brad said, it’s time to formalize the rules of the road.\n\nThis way we can ensure safety, control of dual use tech proliferation, while also ensuring commercial innovation and competition can thrive with choice of closed and open weight models.\n\nThe sovereign frontier should bear the cost of building safely and managing the risk, so the rest of the economy can use the tool without the tax of defending against it. At the commercial frontier, open- and closed-weight models should compete freely.\n\nWe also need to ensure that we learn from other industries such as Aerospace or Nuclear or Defense Tech and separate out the model development such that capabilities don’t cross over and create proliferation risk and/or regulatory capture. \n\nWe need to discuss and create solutions to ensure the most powerful AI is built responsibly, while everyone else remains free to build with it.",
+          "createdAt": "2026-12-08T18:21:57.000Z",
+          "url": "https://x.com/satyanadella/status/2130367291191968139",
+          "likes": 2707,
+          "retweets": 353,
+          "replies": 860,
           "isQuote": true,
-          "quotedTweetId": "2128885485246521438"
+          "quotedTweetId": "2130308889682063790"
+        },
+        {
+          "id": "2130308889682063790",
+          "text": "AI safety can’t wait. That’s why today we’re calling for action on five fronts to help address it:\n\n• Place legal limits on the development and use of the most dangerous AI capabilities\n• Adopt safety regulation, including government evaluations, for advanced frontier models\n• Mobilize the broader tech ecosystem to prevent AI misuse, including by requiring that cloud service providers know the customers who are accessing AI models\n• Build societal resilience and effective response capabilities for AI incidents\n• Strengthen international collaboration. \n\nRead more details from @BradSmi here: https://t.co/DPCB1dTIDT",
+          "createdAt": "2026-12-08T14:29:53.000Z",
+          "url": "https://x.com/satyanadella/status/2130308889682063790",
+          "likes": 3378,
+          "retweets": 674,
+          "replies": 1591,
+          "isQuote": false,
+          "quotedTweetId": null
         }
       ]
     }
   ],
   "stats": {
-    "xBuilders": 1,
-    "totalTweets": 1
+    "xBuilders": 2,
+    "totalTweets": 3
   }
 }
