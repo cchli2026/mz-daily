@@ -1,51 +1,9 @@
 {
-  "generatedAt": "2026-12-11T07:00:25.496Z",
+  "generatedAt": "2026-12-12T07:00:17.351Z",
   "lookbackHours": 24,
-  "x": [
-    {
-      "source": "x",
-      "name": "Jay Gupta",
-      "handle": "jayagup10",
-      "bio": "tweets about AI and other fun stuff. currently @foundationcap; wrote the context graph paper.\n\npreviously McKinsey, @georgiatech, @stackfolio (acquired),",
-      "tweets": [
-        {
-          "id": "2131280064876794167",
-          "text": "Praise and blame are both passing conditions",
-          "createdAt": "2026-12-11T06:48:59.000Z",
-          "url": "https://x.com/jayagup10/status/2131280064876794167",
-          "likes": 5,
-          "retweets": 0,
-          "replies": 0,
-          "isQuote": false,
-          "quotedTweetId": null
-        },
-        {
-          "id": "2131066666679464082",
-          "text": "What a sick honor. Grateful to be included alongside @satyanadella, @alighodsi, and so many people I admire https://t.co/LHVeekQ2se https://t.co/KC04v79VIt",
-          "createdAt": "2026-12-10T16:41:01.000Z",
-          "url": "https://x.com/jayagup10/status/2131066666679464082",
-          "likes": 161,
-          "retweets": 7,
-          "replies": 15,
-          "isQuote": true,
-          "quotedTweetId": "2131054725491564811"
-        },
-        {
-          "id": "2130924416825716749",
-          "text": "Research can simply be a way to postpone having to accept an outcome you can’t control",
-          "createdAt": "2026-12-10T07:15:46.000Z",
-          "url": "https://x.com/jayagup10/status/2130924416825716749",
-          "likes": 34,
-          "retweets": 2,
-          "replies": 4,
-          "isQuote": false,
-          "quotedTweetId": null
-        }
-      ]
-    }
-  ],
+  "x": [],
   "stats": {
-    "xBuilders": 1,
-    "totalTweets": 3
+    "xBuilders": 0,
+    "totalTweets": 0
   }
 }
